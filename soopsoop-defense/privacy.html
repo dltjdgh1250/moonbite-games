@@ -4,7 +4,7 @@
 <style>body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:0 auto;padding:24px 16px 48px;line-height:1.6;color:#222;background:#fff}h1{font-size:1.6em}h2{font-size:1.2em;margin-top:1.6em}hr{margin:40px 0}small{color:#666}td,th{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}table{border-collapse:collapse;margin:8px 0}</style></head>
 <body>
 <h1>SoopSoop Defense – Privacy Policy</h1>
-<p><small>Developer: Moonbite Games · Effective date: November 25, 2026 (previous version: November 19, 2026)</small></p>
+<p><small>Developer: Moonbite Games · Effective date: December 15, 2026 (previous versions: November 25, 2026 · November 19, 2026)</small></p>
 <p>This policy explains how the mobile game <b>SoopSoop Defense</b> (package <code>com.moonbitegames.soopsoop</code>) handles information.</p>
 <h2>1. Information we collect</h2>
 <p>From version 0.28 the game offers <b>cloud save</b> so you do not lose progress when you reinstall or change phones. For this we process:</p>
@@ -12,25 +12,29 @@
 <tr><td>A random account ID (guest account)</td><td>Created automatically the first time the game goes online</td><td>To store your cloud save</td></tr>
 <tr><td>Your game progress and settings (levels, items, stages, currencies, game options)</td><td>Uploaded when your progress changes</td><td>Cloud save and restore</td></tr>
 <tr><td>A random install ID and the time of each save</td><td>With each upload</td><td>To tell your devices apart when two of them have different progress</td></tr>
-<tr><td>Your Google account ID and email address</td><td>Only if you choose "Connect Google" in Settings → Account</td><td>To restore your save on another device</td></tr></table>
-<p>We do not collect your name, contacts, location, photos or advertising ID. There is no analytics, no advertising SDK and no in-app purchase in the current version. We do not sell or share this data with anyone, and we do not use it for advertising.</p>
+<tr><td>Your Google account ID and email address</td><td>Only if you choose "Connect Google" in Settings → Account</td><td>To restore your save on another device</td></tr>
+<tr><td>Purchase records: product ID, Google Play purchase token and order number, purchase time, a one-way (SHA-256) code made from your account ID</td><td>When you buy an in-app item (from version 0.31)</td><td>To check the purchase with Google Play on our server, deliver the item once, restore permanent items, and take back items when a purchase is refunded</td></tr></table>
+<p>Payments are handled by Google Play. We never receive your card or bank details. To protect the purchase check, the app uses Firebase App Check with Google Play Integrity, which tells our server that a request comes from a genuine copy of the app.</p>
+<h2>1-1. Advertising (from version 0.31)</h2>
+<p>The game shows <b>rewarded ads only when you choose to watch one</b> for a bonus. Ads are provided by <b>Google AdMob</b>. To show and measure ads and to prevent ad fraud, AdMob may collect and process your device's advertising ID, approximate location (estimated from your IP address), app interactions (such as ad views and taps), and crash/diagnostic data. In regions where consent is required, the game asks for your choice through Google's consent form first, and you can change it any time in <b>Settings → Ad privacy options</b>. You can also reset or delete your advertising ID in your Android settings. Google's use of this data is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<p>We do not sell your data. Apart from Google AdMob as described above, we do not share it with anyone.</p>
 <h2>2. Where it is stored</h2>
-<p>Cloud saves are stored with Google Firebase (Firebase Authentication and Cloud Firestore, data location: Seoul, South Korea), operated by Google as our service provider. Data is encrypted in transit. A copy of your progress is also kept on your device in the app's local storage.</p>
+<p>Cloud saves and purchase records are stored with Google Firebase (Firebase Authentication, Cloud Firestore and Cloud Functions, data location: Seoul, South Korea), operated by Google as our service provider. Data is encrypted in transit. A copy of your progress is also kept on your device in the app's local storage.</p>
 <h2>3. How long we keep it</h2>
-<p>We keep your cloud save while your account exists. When you delete your account, your cloud save, its backup and your account are deleted immediately; a deletion record containing only the random account ID and the deletion time is kept for up to 90 days so that an old device cannot recreate deleted data.</p>
+<p>We keep your cloud save while your account exists. When you delete your account, your cloud save, its backup and your account are deleted immediately; a deletion record containing only the random account ID and the deletion time is kept for up to 90 days so that an old device cannot recreate deleted data. Your purchase list is deleted with your account, but the purchase verification record (product ID, purchase token, order number, purchase time, and for permanent items the history of moves between accounts) is kept, no longer linked to your account, for up to 5 years so the same purchase cannot be paid out twice and refunds can be handled.</p>
 <h2>4. Deleting your account and data</h2>
 <p>In the game: <b>Settings → Account &amp; Cloud Save → Delete account</b>. You can also request deletion on the web: <a href="account-delete.html">account deletion request</a>. Uninstalling the app does not delete your cloud save.</p>
 <h2>5. Permissions</h2>
-<p>The app uses the Internet permission for cloud save and, if you choose it, Google sign-in.</p>
+<p>The app uses the Internet permission for cloud save, Google sign-in (if you choose it) and ads; the Google Play billing permission for in-app purchases; and the advertising ID permission used by Google AdMob.</p>
 <h2>6. Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
 <h2>7. Changes</h2>
-<p>If a future version adds advertising, in-app purchases, or other processing of personal data, we will update this policy and the app's store disclosures before that version is released.</p>
+<p>If a future version changes how personal data is processed, we will update this policy and the app's store disclosures before that version is released.</p>
 <h2>8. Contact</h2>
 <p>Moonbite Games · Email: <a href="mailto:bijinieoseu66@gmail.com">bijinieoseu66@gmail.com</a></p>
 <hr>
 <h1>숲숲 디펜스 – 개인정보 처리방침</h1>
-<p><small>개발자: 문바이트 게임즈(Moonbite Games) · 시행일: 2026년 11월 25일 (이전 버전: 2026년 11월 19일)</small></p>
+<p><small>개발자: 문바이트 게임즈(Moonbite Games) · 시행일: 2026년 12월 15일 (이전 버전: 2026년 11월 25일 · 2026년 11월 19일)</small></p>
 <p>이 방침은 모바일 게임 <b>숲숲 디펜스(SoopSoop Defense)</b>(패키지 <code>com.moonbitegames.soopsoop</code>)가 정보를 어떻게 다루는지 설명합니다.</p>
 <h2>1. 처리하는 정보</h2>
 <p>0.28 버전부터 앱을 다시 설치하거나 기기를 바꿔도 진행이 사라지지 않도록 <b>클라우드 저장</b>을 제공합니다. 이를 위해 다음 정보를 처리합니다.</p>
@@ -38,20 +42,24 @@
 <tr><td>무작위 계정 ID(게스트 계정)</td><td>게임이 처음 온라인에 연결될 때 자동 생성</td><td>클라우드 저장</td></tr>
 <tr><td>게임 진행·설정(레벨, 아이템, 스테이지, 재화, 게임 옵션)</td><td>진행이 바뀔 때 업로드</td><td>클라우드 저장·복구</td></tr>
 <tr><td>무작위 설치 ID와 저장 시각</td><td>업로드할 때마다</td><td>두 기기의 진행이 다를 때 구분</td></tr>
-<tr><td>구글 계정 ID와 이메일 주소</td><td>설정 → 계정에서 직접 '구글 연결'을 선택한 경우에만</td><td>다른 기기에서 저장 데이터 복구</td></tr></table>
-<p>이름, 연락처, 위치, 사진, 광고 ID는 수집하지 않습니다. 현재 버전에는 분석 도구·광고 SDK·인앱 결제가 없습니다. 이 정보를 판매하거나 다른 곳에 제공하지 않으며 광고에 쓰지 않습니다.</p>
+<tr><td>구글 계정 ID와 이메일 주소</td><td>설정 → 계정에서 직접 '구글 연결'을 선택한 경우에만</td><td>다른 기기에서 저장 데이터 복구</td></tr>
+<tr><td>구매 기록: 상품 ID, Google Play 구매 토큰·주문 번호, 구매 시각, 계정 ID로 만든 일방향(SHA-256) 코드</td><td>인앱 상품을 살 때(0.31 버전부터)</td><td>서버에서 Google Play로 구매를 확인하고, 상품을 한 번만 지급하고, 영구 상품을 복원하고, 환불된 구매의 상품을 회수하기 위해</td></tr></table>
+<p>결제는 Google Play가 처리하며, 카드·계좌 정보는 저희가 받지 않습니다. 구매 확인을 보호하기 위해 Firebase App Check(Google Play Integrity)를 사용하며, 이는 요청이 정품 앱에서 왔는지 서버에 알려 줍니다.</p>
+<h2>1-1. 광고 (0.31 버전부터)</h2>
+<p>게임은 이용자가 추가 보상을 받으려고 <b>직접 선택할 때만 보상형 광고</b>를 보여 줍니다. 광고는 <b>Google AdMob</b>이 제공합니다. AdMob은 광고 표시·성과 측정·부정 클릭 방지를 위해 기기의 광고 ID, 대략적인 위치(IP 주소로 추정), 앱 상호작용(광고 시청·터치 등), 비정상 종료·진단 정보를 수집·처리할 수 있습니다. 동의가 필요한 지역에서는 먼저 Google 동의 화면으로 선택을 받으며, <b>설정 → 광고 개인정보 옵션</b>에서 언제든 바꿀 수 있습니다. 광고 ID는 안드로이드 설정에서 재설정하거나 삭제할 수 있습니다. Google의 데이터 사용은 <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>에 설명되어 있습니다.</p>
+<p>개인정보를 판매하지 않으며, 위의 Google AdMob 외에는 다른 곳에 제공하지 않습니다.</p>
 <h2>2. 보관 위치</h2>
-<p>클라우드 저장 데이터는 수탁사인 Google이 운영하는 Firebase(Firebase Authentication, Cloud Firestore, 저장 지역: 대한민국 서울)에 보관됩니다. 전송 중 암호화됩니다. 진행 데이터 사본은 이용자 기기의 앱 로컬 저장소에도 보관됩니다.</p>
+<p>클라우드 저장 데이터와 구매 기록은 수탁사인 Google이 운영하는 Firebase(Firebase Authentication, Cloud Firestore, Cloud Functions, 저장 지역: 대한민국 서울)에 보관됩니다. 전송 중 암호화됩니다. 진행 데이터 사본은 이용자 기기의 앱 로컬 저장소에도 보관됩니다.</p>
 <h2>3. 보관 기간</h2>
-<p>계정이 있는 동안 보관합니다. 계정을 삭제하면 클라우드 저장 데이터, 그 백업, 계정이 즉시 삭제됩니다. 다만 예전 기기가 삭제된 데이터를 다시 만들지 못하도록, 무작위 계정 ID와 삭제 시각만 담은 삭제 기록을 최대 90일 보관합니다.</p>
+<p>계정이 있는 동안 보관합니다. 계정을 삭제하면 클라우드 저장 데이터, 그 백업, 계정이 즉시 삭제됩니다. 다만 예전 기기가 삭제된 데이터를 다시 만들지 못하도록, 무작위 계정 ID와 삭제 시각만 담은 삭제 기록을 최대 90일 보관합니다. 구매 목록은 계정과 함께 삭제되지만, 같은 구매로 상품이 두 번 지급되는 것을 막고 환불을 처리하기 위해 구매 확인 기록(상품 ID, 구매 토큰, 주문 번호, 구매 시각, 영구 상품의 계정 간 이전 이력)은 계정과의 연결을 끊은 상태로 최대 5년 보관합니다.</p>
 <h2>4. 계정·데이터 삭제</h2>
 <p>게임 안에서: <b>설정 → 계정 · 클라우드 저장 → 계정 삭제</b>. 웹에서도 요청할 수 있습니다: <a href="account-delete.html">계정 삭제 요청</a>. 앱을 삭제해도 클라우드 저장 데이터는 지워지지 않습니다.</p>
 <h2>5. 권한</h2>
-<p>클라우드 저장과(선택 시) 구글 로그인을 위해 인터넷 권한을 사용합니다.</p>
+<p>클라우드 저장, (선택 시) 구글 로그인, 광고를 위해 인터넷 권한을, 인앱 결제를 위해 Google Play 결제 권한을, Google AdMob이 쓰는 광고 ID 권한을 사용합니다.</p>
 <h2>6. 아동</h2>
 <p>이 게임은 13세 미만 아동을 대상으로 하지 않으며, 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 <h2>7. 변경</h2>
-<p>앞으로 광고, 인앱 결제 또는 그 밖의 개인정보 처리를 추가하면 그 버전을 출시하기 전에 이 방침과 스토어 공개 항목을 먼저 고칩니다.</p>
+<p>앞으로 개인정보 처리 방식이 바뀌면 그 버전을 출시하기 전에 이 방침과 스토어 공개 항목을 먼저 고칩니다.</p>
 <h2>8. 문의</h2>
 <p>문바이트 게임즈 · 이메일: <a href="mailto:bijinieoseu66@gmail.com">bijinieoseu66@gmail.com</a></p>
 </body></html>
