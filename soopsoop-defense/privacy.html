@@ -21,7 +21,7 @@
 <h2>2. Where it is stored</h2>
 <p>Cloud saves and purchase records are stored with Google Firebase (Firebase Authentication, Cloud Firestore and Cloud Functions, data location: Seoul, South Korea), operated by Google as our service provider. Data is encrypted in transit. A copy of your progress is also kept on your device in the app's local storage.</p>
 <h2>3. How long we keep it</h2>
-<p>We keep your cloud save while your account exists. When you delete your account, your cloud save, its backup and your account are deleted immediately; a deletion record containing only the random account ID and the deletion time is kept for up to 90 days so that an old device cannot recreate deleted data. Your purchase list is deleted with your account, but the purchase verification record (product ID, purchase token, order number, purchase time, and for permanent items the history of moves between accounts) is kept, no longer linked to your account, for up to 5 years so the same purchase cannot be paid out twice and refunds can be handled.</p>
+<p>We keep your cloud save while your account exists. When you delete your account, your cloud save, its backup and your account are deleted immediately; a deletion record containing only the random account ID, the deletion time and its processing status (when the sign-in account was confirmed deleted and the number of deletion attempts) is kept for up to 90 days so that an old device cannot recreate deleted data. Your purchase list is deleted with your account, but the purchase verification record (product ID, purchase token, order number, purchase time, and for permanent items the history of moves between accounts) is kept, no longer linked to your account, for up to 5 years so the same purchase cannot be paid out twice and refunds can be handled.</p>
 <h2>4. Deleting your account and data</h2>
 <p>In the game: <b>Settings → Account &amp; Cloud Save → Delete account</b>. You can also request deletion on the web: <a href="account-delete.html">account deletion request</a>. Uninstalling the app does not delete your cloud save.</p>
 <h2>5. Permissions</h2>
@@ -51,7 +51,7 @@
 <h2>2. 보관 위치</h2>
 <p>클라우드 저장 데이터와 구매 기록은 수탁사인 Google이 운영하는 Firebase(Firebase Authentication, Cloud Firestore, Cloud Functions, 저장 지역: 대한민국 서울)에 보관됩니다. 전송 중 암호화됩니다. 진행 데이터 사본은 이용자 기기의 앱 로컬 저장소에도 보관됩니다.</p>
 <h2>3. 보관 기간</h2>
-<p>계정이 있는 동안 보관합니다. 계정을 삭제하면 클라우드 저장 데이터, 그 백업, 계정이 즉시 삭제됩니다. 다만 예전 기기가 삭제된 데이터를 다시 만들지 못하도록, 무작위 계정 ID와 삭제 시각만 담은 삭제 기록을 최대 90일 보관합니다. 구매 목록은 계정과 함께 삭제되지만, 같은 구매로 상품이 두 번 지급되는 것을 막고 환불을 처리하기 위해 구매 확인 기록(상품 ID, 구매 토큰, 주문 번호, 구매 시각, 영구 상품의 계정 간 이전 이력)은 계정과의 연결을 끊은 상태로 최대 5년 보관합니다.</p>
+<p>계정이 있는 동안 보관합니다. 계정을 삭제하면 클라우드 저장 데이터, 그 백업, 계정이 즉시 삭제됩니다. 다만 예전 기기가 삭제된 데이터를 다시 만들지 못하도록, 무작위 계정 ID, 삭제 시각과 삭제 처리 상태(로그인 계정 삭제 확인 시각, 삭제 시도 횟수)만 담은 삭제 기록을 최대 90일 보관합니다. 구매 목록은 계정과 함께 삭제되지만, 같은 구매로 상품이 두 번 지급되는 것을 막고 환불을 처리하기 위해 구매 확인 기록(상품 ID, 구매 토큰, 주문 번호, 구매 시각, 영구 상품의 계정 간 이전 이력)은 계정과의 연결을 끊은 상태로 최대 5년 보관합니다.</p>
 <h2>4. 계정·데이터 삭제</h2>
 <p>게임 안에서: <b>설정 → 계정 · 클라우드 저장 → 계정 삭제</b>. 웹에서도 요청할 수 있습니다: <a href="account-delete.html">계정 삭제 요청</a>. 앱을 삭제해도 클라우드 저장 데이터는 지워지지 않습니다.</p>
 <h2>5. 권한</h2>
